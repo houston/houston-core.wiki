@@ -1,5 +1,3 @@
-# Ideas
-
 #### Projects
  - Show retired projects and allow "unretiring" them
 
