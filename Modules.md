@@ -2,7 +2,7 @@
 
 Houston's functionality may be extended through modules. For example:
 
- * **[Houston::Slack](https://github.com/houston/houston-slack)** gives Houston the ability to listen to messages via [Slack's Real Time Messaging API](https://api.slack.com/rtm)
+ * **[Houston::Slack](https://github.com/houston/houston-slack)** gives Houston the ability to listen to messages—and respond—via Slack
  * **[Houston::Alerts](https://github.com/houston/houston-alerts)** gives Houston the ability to sync tasks from arbitrary sources and display them as a unified queue
  * **[Houston::Feedback](https://github.com/houston/houston-feedback)** adds a view for quickly importing, tagging, and searching project-specific feedback from customers
  * **[Houston::Roadmap](https://github.com/houston/houston-roadmap)** adds a view for planning project milestones
