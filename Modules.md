@@ -41,8 +41,8 @@ To create a new module, use Houston's generator:
 gem install houston-core
 houston new --module pomodoro
 cd houston-pomodoro
-bundle exec rake db:create db:migrate db:test:prepare
-bundle exec rake test:all
+bundle exec rake db:create db:migrate
+bundle exec rake db:test:prepare test:all
 ```
 
 Note that the module name is `Pomodoro`, but it is namespaced within `Houston::` (and the gem is prefixed with `houston-`).
